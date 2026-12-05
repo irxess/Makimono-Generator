@@ -1,0 +1,26 @@
+recipe: Coffee
+
+not_ready_for_publish: false
+
+description: "This is more a ratio than a recipe. But it is still handy to have in the recipe format because the scaling calculation is neat."
+date_created: 2026-12-05
+last_updated: 2026-12-05
+image: ''
+
+yield: [
+  {amount: 300, unit: g}
+]
+
+steps:
+  - {
+    short: "Brew the coffee",
+    long: "Ensure the grinds are appropriately coarse for however you're brewing. Also align the exxtraction/brewing times with your tastes. Some say long extraction times give more bitterness, we're mostly happy with 3 to 5 minutes. Also accodring to some the water should ideally be at about 90 to 95℃.",
+    ingredients: [
+      {name: coffee, amount: 18, unit: g, comment: ''},
+      {name: water, amount: 300, unit: g, comment: ''}
+    ],
+    active-time: 1,
+    passive-time: 5,
+    type: add,
+    temp: warm,
+  }
